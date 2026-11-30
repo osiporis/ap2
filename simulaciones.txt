@@ -1,0 +1,9 @@
+interes porcentual fijo;1000.0;2000.0;5
+interes adaptativo;1000.0;2000.0;5
+interes porcentual fijo;5000.0;6500.0;12
+interes porcentual fijo;500.0;800.0;5
+interes adaptativo;500.0;800.0;5
+interes porcentual fijo;80.0;800.0;7
+interes porcentual fijo;500.0;6000.0;5
+interes adaptativo;500.0;6000.0;5
+interes porcentual fijo;600.0;7000.0;5
